@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ===== LINK PREVIEW (what Teams shows) — EDIT THESE ===== -->
+  <title>A turning point in Dental Cyber Security</title>
+  <meta name="description" content="Anticipation spreads as new secrets are revealed">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="A turning point in Dental Cyber Security">
+  <meta property="og:description" content="Anticipation spreads as new secrets are revealed">
+  <meta property="og:image" content="https://gazzzah.github.io/745A6F1D-4B4B-46D4-B0B0-3B30BF9152D9.png">
+  <!-- ========================================================= -->
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+  <style>
+    html {
+      min-height: 100%;
+      background: hsl(0, 100%, 50%);
+      animation: hueshift 8s linear infinite; /* change 12s to speed up/slow down */
+    }
+    /* Every 30° of hue, full saturation, 50% lightness (= purest colour in HSL) */
+    @keyframes hueshift {
+      0%      { background: hsl(0,   100%, 50%); }
+      8.33%   { background: hsl(30,  100%, 50%); }
+      16.67%  { background: hsl(60,  100%, 50%); }
+      25%     { background: hsl(90,  100%, 50%); }
+      33.33%  { background: hsl(120, 100%, 50%); }
+      41.67%  { background: hsl(150, 100%, 50%); }
+      50%     { background: hsl(180, 100%, 50%); }
+      58.33%  { background: hsl(210, 100%, 50%); }
+      66.67%  { background: hsl(240, 100%, 50%); }
+      75%     { background: hsl(270, 100%, 50%); }
+      83.33%  { background: hsl(300, 100%, 50%); }
+      91.67%  { background: hsl(330, 100%, 50%); }
+      100%    { background: hsl(360, 100%, 50%); }
+    }
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 600px;
+      margin: 5em auto;
+      padding: 0 1.5em;
+      text-align: center;
+      line-height: 1.6;
+      color: #fff;
+      text-shadow: 0 1px 3px rgba(0,0,0,.6), 0 0 12px rgba(0,0,0,.3);
+    }
+    h1 { font-size: 2.5em; margin-bottom: .2em; }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HIDDEN MESSAGE — EDIT THIS ===== -->
+  <h1>Gareth and Sara<br>are having a baby!</h1>
+  <p>Coming mid 2027</p>
+  <!-- ====================================== -->
+
+  <script>
+    // Confetti on page load: one big burst, then two side cannons
+    window.addEventListener('load', () => {
+      confetti({ particleCount: 200, spread: 90, origin: { y: 0.6 } });
+      setTimeout(() => {
+        confetti({ particleCount: 100, angle: 60,  spread: 70, origin: { x: 0 } });
+        confetti({ particleCount: 100, angle: 120, spread: 70, origin: { x: 1 } });
+      }, 500);
+    });
+  </script>
+
+</body>
+</html>
